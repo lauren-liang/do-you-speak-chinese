@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="https://glitch.com/favicon.ico" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Castoro+Titling&family=Vina+Sans&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>do you speak chinese?</title>
+
+    <!-- The website stylesheet -->
+    <link rel="stylesheet" href="/style.css" />
+
+    <!-- The website JavaScript file -->
+    <script src="/script.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.js"></script>
+  </head>
+
+  <body>
+    <h1>do you speak chinese ?</h1>
+
+    <img
+      id="map"
+      src="https://cdn.glitch.global/83595694-f9bc-419a-b0a8-ca18dc89af2e/chinese_dialect_map_Small-removebg-preview.png?v=1681884239808"
+    />
+
+    <!----------- ICONS ------------>
+
+    <img
+      class="mooncake"
+      id="moon1"
+      src="https://cdn.glitch.global/83595694-f9bc-419a-b0a8-ca18dc89af2e/mooncake.png?v=1681885205223"
+    />
+
+    <img
+      class="noodle"
+      id="noodle1"
+      src="https://cdn.glitch.global/83595694-f9bc-419a-b0a8-ca18dc89af2e/ZHAJIANG%20MIAN.png?v=1681957613491"
+    />
+
+    <img
+      class="tofu"
+      id="tofu1"
+      src="https://cdn.glitch.global/83595694-f9bc-419a-b0a8-ca18dc89af2e/Changsha%20Stinky%20Tofu.png?v=1681959277687"
+    />
+
+    <img
+      class="desert"
+      id="desert1"
+      src="https://cdn.glitch.global/83595694-f9bc-419a-b0a8-ca18dc89af2e/Ching%20bo%20leung.png?v=1682476816819"
+    />
+
+    <img
+      class="dry"
+      id="dry1"
+      src="https://cdn.glitch.global/83595694-f9bc-419a-b0a8-ca18dc89af2e/hot%20dry%20nood.png?v=1682480422830"
+    />
+
+    <img
+      class="chicken"
+      id="chicken1"
+      src="https://cdn.glitch.global/83595694-f9bc-419a-b0a8-ca18dc89af2e/chicken.png?v=1682484239471"
+    />
+
+    <img
+      class="pork"
+      id="pork1"
+      src="https://cdn.glitch.global/83595694-f9bc-419a-b0a8-ca18dc89af2e/lychee%20pork.png?v=1682484983949"
+    />
+
+    <!----------- TEXT ------------>
+
+    <div class="canto">
+      <p id="cantoinfo">Yue (Cantonese)</p>
+      <p id="cantodesc">
+        Cantonese is a dialect of the Chinese language spoken mainly in the
+        Guangdong province of China, as well as in Hong Kong and Macau. It is a
+        tonal language, with nine distinct tones, and has a complex phonology
+        with a large number of consonants and vowels. Cantonese is known for its
+        rich vocabulary and idiomatic expressions, making it a popular language
+        for poetry and literature. It also has a unique system of slang and
+        colloquial expressions known as "yueyu", which are commonly used in
+        everyday conversation. Cantonese is an important cultural marker of
+        Southern China and is widely spoken by the Chinese diaspora around the
+        world.
+      </p>
+    </div>
+
+    <div class="mando">
+      <p id="mandoinfo">Mandarin</p>
+      <p id="mandodesc">
+        <!--       </p><p> -->
+
+        Mandarin is a dialect of the Chinese language spoken by the majority of
+        the population in China. It is also one of the official languages of
+        Taiwan and Singapore. Mandarin has a relatively simple phonology with
+        four main tones and a neutral tone, and is known for its use of "pinyin"
+        - a system of romanization that helps learners to pronounce Mandarin
+        words accurately. It is the standard form of Chinese used in official
+        contexts such as education, media, and government, and is widely taught
+        as a second language globally. Mandarin is an important cultural marker
+        of China and its influence is growing rapidly in the world.
+      </p>
+    </div>
+
+    <div class="xiang">
+      <p id="xianginfo">Xiang (Hunanese)</p>
+      <p id="xiangdesc">
+        Xiang is a dialect of the Chinese language spoken mainly in the Hunan
+        province of China, as well as in some parts of Guangxi and Guizhou
+        provinces. It is a tonal language with four or five distinct tones and
+        has a complex phonology with a large number of consonants and vowels.
+        Xiang is known for its distinct grammar, idiomatic expressions and
+        colloquialisms, making it a unique and colorful language. It has a rich
+        literary tradition, with famous works such as the "Yuelu Shu" - a
+        collection of ancient texts from the Hunan region. Xiang is an important
+        cultural marker of Central China and is widely spoken by the Chinese
+        diaspora in Southeast Asia.
+      </p>
+    </div>
+
+    <div class="min">
+      <p id="mininfo">Min</p>
+      <p id="mindesc">
+        Min is a group of dialects of the Chinese language spoken mainly in the
+        Fujian province of China, as well as in Taiwan and Southeast Asia. It is
+        a tonal language with a variable number of tones depending on the
+        dialect, and has a phonology that is distinct from other Chinese
+        dialects. Min is known for its complex grammar and syntax, and is
+        considered to be one of the most challenging Chinese dialects to learn.
+        It has a rich literary and cultural tradition, with famous works such as
+        the "Jin Ping Mei" - a novel from the Ming Dynasty. Min is an important
+        cultural marker of Southern China and is widely spoken by the Chinese
+        diaspora in Southeast Asia.
+      </p>
+    </div>
+
+    <div class="gan">
+      <p id="ganinfo">Gan</p>
+      <p id="gandesc">
+        Gan is a dialect of the Chinese language spoken mainly in the Jiangxi
+        province of China, as well as in some parts of Hubei, Hunan and Anhui
+        provinces. It is a tonal language with a complex phonology that features
+        many vowels and consonants not found in other Chinese dialects. Gan is
+        known for its unique intonation and rhythm, which distinguishes it from
+        other Chinese dialects. It has a rich cultural heritage, with famous
+        works such as the "Youyang Zazu" - a Tang Dynasty encyclopedic text. Gan
+        is an important cultural marker of Central China and is widely spoken by
+        the Chinese diaspora in Southeast Asia.
+      </p>
+    </div>
+
+    <div class="wu">
+      <p id="wuinfo">Wu</p>
+      <p id="wudesc">
+        Wu is a group of dialects of the Chinese language spoken mainly in the
+        Zhejiang, Jiangsu, and Shanghai regions of China. It is a tonal language
+        with a variable number of tones depending on the dialect, and has a
+        phonology that is distinct from other Chinese dialects. Wu is known for
+        its soft and melodic intonation, and is considered to be one of the most
+        beautiful-sounding Chinese dialects. It has a rich cultural heritage,
+        with famous works such as the "Suzhou Pingtan" - a form of storytelling
+        and ballad singing. Wu is an important cultural marker of Eastern China
+        and is widely spoken by the Chinese diaspora in Southeast Asia.
+      </p>
+    </div>
+
+    <div class="hakka">
+      <p id="hakkainfo">Hakka</p>
+      <p id="hakkadesc">
+        Hakka is a dialect of the Chinese language spoken mainly in the
+        Guangdong, Fujian, Jiangxi, and Hunan provinces of China, as well as in
+        Taiwan and Southeast Asia. It is a tonal language with a complex
+        phonology that features many distinct consonants and vowels. Hakka is
+        known for its unique cultural identity, and its speakers are often
+        referred to as the "guest people" due to their history of migration and
+        displacement. It has a rich cultural heritage, with famous works such as
+        the "Beiguan" - a form of traditional music. Hakka is an important
+        cultural marker of Southern China and is widely spoken by the Chinese
+        diaspora in Southeast Asia.
+      </p>
+    </div>
+
+    <!----------- ABOUT POPUP------------>
+
+    <p>
+      <img
+        id="liang"
+        src="https://cdn.glitch.global/83595694-f9bc-419a-b0a8-ca18dc89af2e/liang.png?v=1682498556255"
+      />
+    </p>
+
+    <p class="abtpop">
+      Do you speak Chinese?
+      <br />
+      <br />
+      Well, yes, but probably not the dialect you're thinking of.
+      <br />
+      <br />
+      Although Mandarin is spoken by 70 percent of all Chinese speakers and is
+      the official language of China, the Chinese language has a plethora of
+      unique dialects that many are unaware of (my family speaks Cantonese).
+      <br />
+      <br />
+      By hovering over the dishes on the map, you can reveal information about
+      Chinese's 7 main dialects. I hope for this website to serve as a fun and
+      interactive way for anyone to learn more about the Chinese language, as
+      well as highlight and celebrate each dialect's unique qualities.
+      <br />
+      <br />
+      Creator: Lauren Liang
+    </p>
+  </body>
+</html>
